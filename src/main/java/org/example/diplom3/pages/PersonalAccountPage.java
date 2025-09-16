@@ -10,6 +10,7 @@ import java.time.Duration;
 
 import static org.openqa.selenium.By.xpath;
 
+//Класс личного кабинета
 public class PersonalAccountPage {
 
     private WebDriver driver;
@@ -35,6 +36,7 @@ public class PersonalAccountPage {
         this.driver = driver;
         PageFactory.initElements(driver, this);
     }
+
 
     public void clickConstructorButton() { ConstructorButton.click(); } // Метод клика по кнопке Конструктор
     public void clickLogoStellarBurgers() { logoStellarBurgers.click(); } // Метод клика по кнопке логотипа Stellar Burgers

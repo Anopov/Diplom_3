@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.diplom3.tests.PersonalAccountTest" time="11.683" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.diplom3.tests.PersonalAccountTest" time="15.844" tests="3" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="15"/>
     <property name="webdriver.chrome.driver" value="C:\Users\Aleksandr\.cache\selenium\chromedriver\win64\140.0.7339.82\chromedriver.exe"/>
@@ -17,7 +17,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="RU"/>
     <property name="sun.boot.library.path" value="C:\Users\Aleksandr\.jdks\openjdk-15.0.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\Aleksandr\AppData\Local\Temp\surefire10130200102213321948\surefirebooter-20250914132223760_3.jar C:\Users\Aleksandr\AppData\Local\Temp\surefire10130200102213321948 2025-09-14T13-22-23_632-jvmRun1 surefire-20250914132223760_1tmp surefire_0-20250914132223760_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Aleksandr\AppData\Local\Temp\surefire8609088847522859620\surefirebooter-20250917002817547_3.jar C:\Users\Aleksandr\AppData\Local\Temp\surefire8609088847522859620 2025-09-17T00-28-17_419-jvmRun1 surefire-20250917002817547_1tmp surefire_0-20250917002817547_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\Aleksandr\IdeaProjects\Diplom\Diplom_3\target\test-classes;C:\Users\Aleksandr\IdeaProjects\Diplom\Diplom_3\target\classes;C:\Users\Aleksandr\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.3\junit-jupiter-api-5.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\Aleksandr\.m2\repository\org\junit\platform\junit-platform-commons\1.9.3\junit-platform-commons-1.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Aleksandr\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.3\junit-jupiter-engine-5.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\junit\platform\junit-platform-engine\1.9.3\junit-platform-engine-1.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.3\junit-jupiter-5.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.3\junit-jupiter-params-5.9.3.jar;C:\Users\Aleksandr\.m2\repository\org\mockito\mockito-core\5.3.1\mockito-core-5.3.1.jar;C:\Users\Aleksandr\.m2\repository\net\bytebuddy\byte-buddy\1.14.4\byte-buddy-1.14.4.jar;C:\Users\Aleksandr\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.4\byte-buddy-agent-1.14.4.jar;C:\Users\Aleksandr\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-java\4.15.0\selenium-java-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-api\4.15.0\selenium-api-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.15.0\selenium-chrome-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.15.0\selenium-chromium-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-json\4.15.0\selenium-json-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.15.0\selenium-manager-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.15.0\selenium-devtools-v117-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.15.0\selenium-devtools-v118-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.15.0\selenium-devtools-v119-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.15.0\selenium-devtools-v85-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.15.0\selenium-edge-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.15.0\selenium-firefox-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-http\4.15.0\selenium-http-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.15.0\selenium-ie-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.15.0\selenium-remote-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Aleksandr\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Aleksandr\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Aleksandr\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Aleksandr\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Aleksandr\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Aleksandr\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\Aleksandr\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-os\4.15.0\selenium-os-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.15.0\selenium-safari-driver-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\org\seleniumhq\selenium\selenium-support\4.15.0\selenium-support-4.15.0.jar;C:\Users\Aleksandr\.m2\repository\io\github\bonigarcia\webdrivermanager\5.5.3\webdrivermanager-5.5.3.jar;C:\Users\Aleksandr\.m2\repository\org\slf4j\slf4j-api\2.0.7\slf4j-api-2.0.7.jar;C:\Users\Aleksandr\.m2\repository\com\github\docker-java\docker-java\3.3.3\docker-java-3.3.3.jar;C:\Users\Aleksandr\.m2\repository\com\github\docker-java\docker-java-core\3.3.3\docker-java-core-3.3.3.jar;C:\Users\Aleksandr\.m2\repository\com\github\docker-java\docker-java-api\3.3.3\docker-java-api-3.3.3.jar;C:\Users\Aleksandr\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\Aleksandr\.m2\repository\commons-io\commons-io\2.6\commons-io-2.6.jar;C:\Users\Aleksandr\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\Aleksandr\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\Aleksandr\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\Aleksandr\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.75\bcpkix-jdk18on-1.75.jar;C:\Users\Aleksandr\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.75\bcprov-jdk18on-1.75.jar;C:\Users\Aleksandr\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.75\bcutil-jdk18on-1.75.jar;C:\Users\Aleksandr\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Aleksandr\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.3\docker-java-transport-httpclient5-3.3.3.jar;C:\Users\Aleksandr\.m2\repository\com\github\docker-java\docker-java-transport\3.3.3\docker-java-transport-3.3.3.jar;C:\Users\Aleksandr\.m2\repository\net\java\dev\jna\jna\5.12.1\jna-5.12.1.jar;C:\Users\Aleksandr\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Aleksandr\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Aleksandr\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\Aleksandr\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\Aleksandr\.m2\repository\io\rest-assured\rest-assured\5.3.0\rest-assured-5.3.0.jar;C:\Users\Aleksandr\.m2\repository\org\apache\groovy\groovy\4.0.6\groovy-4.0.6.jar;C:\Users\Aleksandr\.m2\repository\org\apache\groovy\groovy-xml\4.0.6\groovy-xml-4.0.6.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Aleksandr\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Aleksandr\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Aleksandr\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Aleksandr\.m2\repository\org\hamcrest\hamcrest\2.1\hamcrest-2.1.jar;C:\Users\Aleksandr\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Aleksandr\.m2\repository\io\rest-assured\json-path\5.3.0\json-path-5.3.0.jar;C:\Users\Aleksandr\.m2\repository\org\apache\groovy\groovy-json\4.0.6\groovy-json-4.0.6.jar;C:\Users\Aleksandr\.m2\repository\io\rest-assured\rest-assured-common\5.3.0\rest-assured-common-5.3.0.jar;C:\Users\Aleksandr\.m2\repository\io\rest-assured\xml-path\5.3.0\xml-path-5.3.0.jar;C:\Users\Aleksandr\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Aleksandr\.m2\repository\io\qameta\allure\allure-junit5\2.25.0\allure-junit5-2.25.0.jar;C:\Users\Aleksandr\.m2\repository\io\qameta\allure\allure-junit-platform\2.25.0\allure-junit-platform-2.25.0.jar;C:\Users\Aleksandr\.m2\repository\io\qameta\allure\allure-java-commons\2.25.0\allure-java-commons-2.25.0.jar;C:\Users\Aleksandr\.m2\repository\io\qameta\allure\allure-model\2.25.0\allure-model-2.25.0.jar;C:\Users\Aleksandr\.m2\repository\io\qameta\allure\allure-test-filter\2.25.0\allure-test-filter-2.25.0.jar;C:\Users\Aleksandr\.m2\repository\org\junit\platform\junit-platform-launcher\1.9.2\junit-platform-launcher-1.9.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -32,7 +32,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Aleksandr\AppData\Local\Temp\surefire10130200102213321948\surefirebooter-20250914132223760_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Aleksandr\AppData\Local\Temp\surefire8609088847522859620\surefirebooter-20250917002817547_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="15.0.1+9-18"/>
@@ -59,171 +59,495 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="59.0"/>
   </properties>
-  <testcase name="testAuthorizationThroughLogInAccount" classname="com.example.diplom3.tests.PersonalAccountTest" time="11.68">
-    <system-out><![CDATA[13:23:20.854 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.5.3
-13:23:20.861 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=140 in cache (valid until 14:15:20 14/09/2025 MSK)
-13:23:20.862 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome140=140.0.7339.82 in cache (valid until 12:10:23 15/09/2025 MSK)
-13:23:20.862 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 140.0.7339.82 (resolved driver for Chrome 140)
-13:23:20.867 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 140.0.7339.82 found in cache
-13:23:20.867 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Aleksandr\.cache\selenium\chromedriver\win64\140.0.7339.82\chromedriver.exe
-13:23:22.065 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
-13:23:22.065 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
-13:23:22.171 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
-13:23:22.171 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
-13:23:22.171 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
-13:23:22.171 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
-13:23:22.171 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
-13:23:22.171 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/register HTTP/1.1
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/register HTTP/1.1[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 98[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/register HTTP/1.1
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Accept: */*
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Content-Length: 98
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
-13:23:22.171 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
-13:23:22.171 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1757845402057@yandex.ru","password":"Pass1757845402057","name":"Name1757845402058"}"
-13:23:22.307 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Date: Sun, 14 Sep 2025 10:23:20 GMT[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzY5Nzk4OWVkMjgwMDAxYjY5ZGE1NSIsImlhdCI6MTc1Nzg0NTQwMCwiZXhwIjoxNzU3ODQ2NjAwfQ.0FYdQ4zkyG-WczE30tQSaEKfchTXM3GIYWO8EBj6NYw[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-tSZ1UEOupOPanClHhTKC16j9r40"[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
-13:23:22.308 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Date: Sun, 14 Sep 2025 10:23:20 GMT
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzY5Nzk4OWVkMjgwMDAxYjY5ZGE1NSIsImlhdCI6MTc1Nzg0NTQwMCwiZXhwIjoxNzU3ODQ2NjAwfQ.0FYdQ4zkyG-WczE30tQSaEKfchTXM3GIYWO8EBj6NYw
-13:23:22.308 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-tSZ1UEOupOPanClHhTKC16j9r40"
-13:23:22.308 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
-13:23:22.308 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
-13:23:22.308 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
-13:23:31.411 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
-13:23:31.412 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
-13:23:31.468 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65266<->65.21.157.181:443 closed
-13:23:31.468 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65360<->65.21.157.181:443 closed
-13:23:31.469 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65334<->65.21.157.181:443 closed
-13:23:31.469 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65293<->65.21.157.181:443 closed
-13:23:31.469 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65333<->65.21.157.181:443 closed
-13:23:31.469 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:65267<->65.21.157.181:443 closed
-13:23:31.526 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
-13:23:31.526 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
-13:23:31.526 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
-13:23:31.526 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
-13:23:31.526 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
-13:23:31.526 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/login HTTP/1.1
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/login HTTP/1.1[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 71[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/login HTTP/1.1
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Accept: */*
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Content-Length: 71
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
-13:23:31.526 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
-13:23:31.526 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1757845402057@yandex.ru","password":"Pass1757845402057"}"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Date: Sun, 14 Sep 2025 10:23:30 GMT[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-3kr7bFsPGYx4P+vwqKrkJrlxzP4"[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
-13:23:31.664 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Date: Sun, 14 Sep 2025 10:23:30 GMT
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
-13:23:31.664 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-3kr7bFsPGYx4P+vwqKrkJrlxzP4"
-13:23:31.664 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
-13:23:31.664 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
-13:23:31.664 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
-13:23:31.665 [main] DEBUG org.apache.http.wire --  << "{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzY5Nzk4OWVkMjgwMDAxYjY5ZGE1NSIsImlhdCI6MTc1Nzg0NTQxMCwiZXhwIjoxNzU3ODQ2NjEwfQ.AqfxG0tlTruBPAsyF2djY-cltztUkvZq7LMj5fqP-8Q","refreshToken":"f5c0702e4d5e10da6d9be167c23c88f957db8cccbf5d9243dbbe0b7dc3336c9bdc0241c4f3d320b5","user":{"email":"email1757845402057@yandex.ru","name":"Name1757845402058"}}"
-13:23:31.665 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@1946d235
-13:23:31.665 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Connection can be kept alive indefinitely
-13:23:31.684 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
-13:23:31.684 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
-13:23:31.786 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
-13:23:31.786 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
-13:23:31.786 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
-13:23:31.786 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
-13:23:31.786 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: DELETE /api/auth/user HTTP/1.1
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "DELETE /api/auth/user HTTP/1.1[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzY5Nzk4OWVkMjgwMDAxYjY5ZGE1NSIsImlhdCI6MTc1Nzg0NTQxMCwiZXhwIjoxNzU3ODQ2NjEwfQ.AqfxG0tlTruBPAsyF2djY-cltztUkvZq7LMj5fqP-8Q[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> DELETE /api/auth/user HTTP/1.1
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzY5Nzk4OWVkMjgwMDAxYjY5ZGE1NSIsImlhdCI6MTc1Nzg0NTQxMCwiZXhwIjoxNzU3ODQ2NjEwfQ.AqfxG0tlTruBPAsyF2djY-cltztUkvZq7LMj5fqP-8Q
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> Accept: */*
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
-13:23:31.786 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 403 Forbidden[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Date: Sun, 14 Sep 2025 10:23:30 GMT[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Content-Length: 43[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
-13:23:31.831 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 403 Forbidden
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 403 Forbidden
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Date: Sun, 14 Sep 2025 10:23:30 GMT
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Content-Length: 43
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
-13:23:31.831 [main] DEBUG org.apache.http.headers -- << ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"
-13:23:31.831 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
-13:23:31.831 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
-13:23:31.831 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+  <testcase name="testAccountTransitionConstructor" classname="com.example.diplom3.tests.PersonalAccountTest" time="5.252">
+    <system-out><![CDATA[00:28:54.069 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.5.3
+00:28:54.079 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=140 in cache (valid until 00:56:55 17/09/2025 MSK)
+00:28:54.079 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome140=140.0.7339.82 in cache (valid until 19:25:25 17/09/2025 MSK)
+00:28:54.079 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 140.0.7339.82 (resolved driver for Chrome 140)
+00:28:54.087 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 140.0.7339.82 found in cache
+00:28:54.087 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Aleksandr\.cache\selenium\chromedriver\win64\140.0.7339.82\chromedriver.exe
+00:28:55.460 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:28:55.460 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:28:55.576 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:28:55.576 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:28:55.576 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:28:55.576 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:28:55.576 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:28:55.576 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/register HTTP/1.1
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/register HTTP/1.1[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 98[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:28:55.576 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/register HTTP/1.1
+00:28:55.576 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> Content-Length: 98
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:28:55.577 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:28:55.577 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058135453@yandex.ru","password":"Pass1758058135453","name":"Name1758058135453"}"
+00:28:55.708 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:28:55.708 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:28:55.708 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:47 GMT[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjhmOWVkMjgwMDAxYjZhMTM0NCIsImlhdCI6MTc1ODA1ODEyNywiZXhwIjoxNzU4MDU5MzI3fQ.qmRabeP-BnR3vp2OFeygainPXVvy81yi4-v-m4jbC04[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-XUVI39X+vVAHtIRHg8FPfqrmvtA"[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:28:55.709 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:47 GMT
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjhmOWVkMjgwMDAxYjZhMTM0NCIsImlhdCI6MTc1ODA1ODEyNywiZXhwIjoxNzU4MDU5MzI3fQ.qmRabeP-BnR3vp2OFeygainPXVvy81yi4-v-m4jbC04
+00:28:55.709 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-XUVI39X+vVAHtIRHg8FPfqrmvtA"
+00:28:55.709 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:28:55.709 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:28:55.709 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:28:58.252 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:28:58.252 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:28:58.356 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:28:58.356 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:28:58.356 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:28:58.356 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:28:58.356 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:28:58.356 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/login HTTP/1.1
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/login HTTP/1.1[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 71[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/login HTTP/1.1
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Content-Length: 71
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:28:58.356 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:28:58.356 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058135453@yandex.ru","password":"Pass1758058135453"}"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:50 GMT[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-c6YFEa13MKo9vX0wdpWQHiQVZ1E"[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:28:58.463 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:50 GMT
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:28:58.463 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-c6YFEa13MKo9vX0wdpWQHiQVZ1E"
+00:28:58.463 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:28:58.463 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:28:58.463 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:28:58.464 [main] DEBUG org.apache.http.wire --  << "{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjhmOWVkMjgwMDAxYjZhMTM0NCIsImlhdCI6MTc1ODA1ODEzMCwiZXhwIjoxNzU4MDU5MzMwfQ.fhcQY7jMjA28pE9IIw1-mKMpP2P4aJ01f33dieo_HmE","refreshToken":"dd72a1f6928c4cebd279a8d32554f8fa6c804955748780f5c7cc1abe758d28ba938c87a390f9a14b","user":{"email":"email1758058135453@yandex.ru","name":"Name1758058135453"}}"
+00:28:58.464 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@58030528
+00:28:58.464 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Connection can be kept alive indefinitely
+00:28:58.483 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:28:58.483 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:28:58.583 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:28:58.583 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:28:58.583 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:28:58.583 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:28:58.583 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: DELETE /api/auth/user HTTP/1.1
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "DELETE /api/auth/user HTTP/1.1[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjhmOWVkMjgwMDAxYjZhMTM0NCIsImlhdCI6MTc1ODA1ODEzMCwiZXhwIjoxNzU4MDU5MzMwfQ.fhcQY7jMjA28pE9IIw1-mKMpP2P4aJ01f33dieo_HmE[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> DELETE /api/auth/user HTTP/1.1
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjhmOWVkMjgwMDAxYjZhMTM0NCIsImlhdCI6MTc1ODA1ODEzMCwiZXhwIjoxNzU4MDU5MzMwfQ.fhcQY7jMjA28pE9IIw1-mKMpP2P4aJ01f33dieo_HmE
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:28:58.584 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 403 Forbidden[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:50 GMT[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Content-Length: 43[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:28:58.628 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 403 Forbidden
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 403 Forbidden
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:50 GMT
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Content-Length: 43
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:28:58.628 [main] DEBUG org.apache.http.headers -- << ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"
+00:28:58.628 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:28:58.629 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:28:58.629 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
 ]]></system-out>
-    <system-err><![CDATA[сент. 14, 2025 1:23:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[сент. 17, 2025 12:28:55 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 140
-сент. 14, 2025 1:23:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+сент. 17, 2025 12:28:55 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.128. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testAccountTransitionLogo" classname="com.example.diplom3.tests.PersonalAccountTest" time="5.066">
+    <system-out><![CDATA[00:28:59.322 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.5.3
+00:28:59.328 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=140 in cache (valid until 00:56:55 17/09/2025 MSK)
+00:28:59.329 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome140=140.0.7339.82 in cache (valid until 19:25:25 17/09/2025 MSK)
+00:28:59.329 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 140.0.7339.82 (resolved driver for Chrome 140)
+00:28:59.333 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 140.0.7339.82 found in cache
+00:28:59.334 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Aleksandr\.cache\selenium\chromedriver\win64\140.0.7339.82\chromedriver.exe
+00:29:00.495 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:60991<->65.21.157.181:443 closed
+00:29:00.495 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:61031<->65.21.157.181:443 closed
+00:29:00.495 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:61029<->65.21.157.181:443 closed
+00:29:00.495 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:61109<->65.21.157.181:443 closed
+00:29:00.496 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:61070<->65.21.157.181:443 closed
+00:29:00.496 [Finalizer] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Connection 0.0.0.0:61110<->65.21.157.181:443 closed
+00:29:00.513 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:00.513 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:00.625 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:00.625 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:00.625 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:29:00.625 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:00.625 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:00.625 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/register HTTP/1.1
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/register HTTP/1.1[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 98[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/register HTTP/1.1
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Content-Length: 98
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:00.625 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:00.625 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058140496@yandex.ru","password":"Pass1758058140496","name":"Name1758058140496"}"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:52 GMT[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk0OWVkMjgwMDAxYjZhMTM0OCIsImlhdCI6MTc1ODA1ODEzMiwiZXhwIjoxNzU4MDU5MzMyfQ.M_qYjG7GXqDpekfWV9SgCUxFuW8jLxOwLXCUwNKCd7I[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-RzUKEhBtqUrqAXDvJj4IP/T6UBA"[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:00.765 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:52 GMT
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk0OWVkMjgwMDAxYjZhMTM0OCIsImlhdCI6MTc1ODA1ODEzMiwiZXhwIjoxNzU4MDU5MzMyfQ.M_qYjG7GXqDpekfWV9SgCUxFuW8jLxOwLXCUwNKCd7I
+00:29:00.765 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-RzUKEhBtqUrqAXDvJj4IP/T6UBA"
+00:29:00.765 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:00.766 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:00.766 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:29:03.265 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:03.265 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:03.371 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:03.371 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:03.371 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:29:03.371 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:03.371 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:03.371 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/login HTTP/1.1
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/login HTTP/1.1[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 71[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/login HTTP/1.1
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Content-Length: 71
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:03.371 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:03.371 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058140496@yandex.ru","password":"Pass1758058140496"}"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:55 GMT[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-kbto879G+xXvhU1ik8xqTKje+BE"[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:03.504 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:55 GMT
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:03.504 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-kbto879G+xXvhU1ik8xqTKje+BE"
+00:29:03.504 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:03.505 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:03.505 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:29:03.505 [main] DEBUG org.apache.http.wire --  << "{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk0OWVkMjgwMDAxYjZhMTM0OCIsImlhdCI6MTc1ODA1ODEzNSwiZXhwIjoxNzU4MDU5MzM1fQ.YoEs1KGjqsKoGrhgy8dil_zWnq2U-52hHUykbe3Gy70","refreshToken":"1fadbf42a111cdd4f4f6f523606cae625a883c9bd5967614dd4f04b251d95982c1070c1bbe569ff0","user":{"email":"email1758058140496@yandex.ru","name":"Name1758058140496"}}"
+00:29:03.505 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@4d424aea
+00:29:03.505 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Connection can be kept alive indefinitely
+00:29:03.522 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:03.522 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:03.626 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:03.626 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:03.626 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:03.626 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:03.626 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: DELETE /api/auth/user HTTP/1.1
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "DELETE /api/auth/user HTTP/1.1[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk0OWVkMjgwMDAxYjZhMTM0OCIsImlhdCI6MTc1ODA1ODEzNSwiZXhwIjoxNzU4MDU5MzM1fQ.YoEs1KGjqsKoGrhgy8dil_zWnq2U-52hHUykbe3Gy70[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> DELETE /api/auth/user HTTP/1.1
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk0OWVkMjgwMDAxYjZhMTM0OCIsImlhdCI6MTc1ODA1ODEzNSwiZXhwIjoxNzU4MDU5MzM1fQ.YoEs1KGjqsKoGrhgy8dil_zWnq2U-52hHUykbe3Gy70
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:03.626 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 403 Forbidden[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:55 GMT[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Content-Length: 43[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:03.676 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 403 Forbidden
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 403 Forbidden
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:55 GMT
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Content-Length: 43
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:03.676 [main] DEBUG org.apache.http.headers -- << ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"
+00:29:03.676 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:03.677 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:03.677 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+]]></system-out>
+    <system-err><![CDATA[сент. 17, 2025 12:29:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+сент. 17, 2025 12:29:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.128. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLogOut" classname="com.example.diplom3.tests.PersonalAccountTest" time="5.514">
+    <system-out><![CDATA[00:29:04.391 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.5.3
+00:29:04.396 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=140 in cache (valid until 00:56:55 17/09/2025 MSK)
+00:29:04.397 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome140=140.0.7339.82 in cache (valid until 19:25:25 17/09/2025 MSK)
+00:29:04.397 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 140.0.7339.82 (resolved driver for Chrome 140)
+00:29:04.402 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 140.0.7339.82 found in cache
+00:29:04.402 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Aleksandr\.cache\selenium\chromedriver\win64\140.0.7339.82\chromedriver.exe
+00:29:05.593 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:05.593 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:05.700 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:05.700 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:05.700 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:29:05.700 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:05.700 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:05.700 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/register HTTP/1.1
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/register HTTP/1.1[\r][\n]"
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 98[\r][\n]"
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:05.700 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:05.701 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:05.701 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:05.701 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/register HTTP/1.1
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Content-Length: 98
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:05.701 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:05.701 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058145584@yandex.ru","password":"Pass1758058145584","name":"Name1758058145584"}"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:28:57 GMT[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk5OWVkMjgwMDAxYjZhMTM0ZCIsImlhdCI6MTc1ODA1ODEzNywiZXhwIjoxNzU4MDU5MzM3fQ.WPQmCrnDBEDegCLumdN8F4l9hLKF1sqcdIIWAOlC2j0[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-jttvUfdO57Zt54lhUXg5brpMyDo"[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:05.836 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:28:57 GMT
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk5OWVkMjgwMDAxYjZhMTM0ZCIsImlhdCI6MTc1ODA1ODEzNywiZXhwIjoxNzU4MDU5MzM3fQ.WPQmCrnDBEDegCLumdN8F4l9hLKF1sqcdIIWAOlC2j0
+00:29:05.836 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-jttvUfdO57Zt54lhUXg5brpMyDo"
+00:29:05.836 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:05.836 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:05.836 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:29:08.781 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:08.792 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:08.892 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:08.892 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:08.892 [main] DEBUG org.apache.http.client.protocol.RequestTargetAuthentication -- Target auth state: UNCHALLENGED
+00:29:08.892 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:08.892 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:08.892 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: POST /api/auth/login HTTP/1.1
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "POST /api/auth/login HTTP/1.1[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Content-Type: application/json[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Content-Length: 71[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> POST /api/auth/login HTTP/1.1
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Content-Type: application/json
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Content-Length: 71
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:08.892 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:08.892 [main] DEBUG org.apache.http.wire --  >> "{"email":"Email1758058145584@yandex.ru","password":"Pass1758058145584"}"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 200 OK[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:29:01 GMT[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Content-Length: 384[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "ETag: W/"180-RQtB4ziGII08q28z6UT0LdRAtaA"[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:09.019 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 200 OK
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 200 OK
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:29:01 GMT
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Content-Length: 384
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:09.019 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:09.020 [main] DEBUG org.apache.http.headers -- << ETag: W/"180-RQtB4ziGII08q28z6UT0LdRAtaA"
+00:29:09.020 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:09.020 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:09.020 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+00:29:09.021 [main] DEBUG org.apache.http.wire --  << "{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk5OWVkMjgwMDAxYjZhMTM0ZCIsImlhdCI6MTc1ODA1ODE0MSwiZXhwIjoxNzU4MDU5MzQxfQ.pFVm8uOl3xOXrbP2iZg2-maDNtOGJYXt5ZFADnjkqr8","refreshToken":"a8946a660b681d1bbac3149d98a32c4c1aecf78ed2e27b8cb556da4dc199e5d3eb8f83932907d881","user":{"email":"email1758058145584@yandex.ru","name":"Name1758058145584"}}"
+00:29:09.021 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@6d41b46a
+00:29:09.021 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Connection can be kept alive indefinitely
+00:29:09.037 [main] DEBUG org.apache.http.impl.conn.BasicClientConnectionManager -- Get connection for route {s}->https://stellarburgers.nomoreparties.site:443
+00:29:09.037 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnectionOperator -- Connecting to stellarburgers.nomoreparties.site:443
+00:29:09.148 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies -- CookieSpec selected: ignoreCookies
+00:29:09.148 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache -- Auth cache not set in the context
+00:29:09.148 [main] DEBUG org.apache.http.client.protocol.RequestProxyAuthentication -- Proxy auth state: UNCHALLENGED
+00:29:09.148 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Attempt 1 to execute request
+00:29:09.148 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Sending request: DELETE /api/auth/user HTTP/1.1
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "DELETE /api/auth/user HTTP/1.1[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk5OWVkMjgwMDAxYjZhMTM0ZCIsImlhdCI6MTc1ODA1ODE0MSwiZXhwIjoxNzU4MDU5MzQxfQ.pFVm8uOl3xOXrbP2iZg2-maDNtOGJYXt5ZFADnjkqr8[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "Accept: */*[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "Host: stellarburgers.nomoreparties.site[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "Connection: Keep-Alive[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.wire --  >> "[\r][\n]"
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> DELETE /api/auth/user HTTP/1.1
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> Authorization: Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzlkNjk5OWVkMjgwMDAxYjZhMTM0ZCIsImlhdCI6MTc1ODA1ODE0MSwiZXhwIjoxNzU4MDU5MzQxfQ.pFVm8uOl3xOXrbP2iZg2-maDNtOGJYXt5ZFADnjkqr8
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> Accept: */*
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> Host: stellarburgers.nomoreparties.site
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> Connection: Keep-Alive
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> User-Agent: Apache-HttpClient/4.5.13 (Java/15.0.1)
+00:29:09.148 [main] DEBUG org.apache.http.headers -- >> Accept-Encoding: gzip,deflate
+00:29:09.199 [main] DEBUG org.apache.http.wire --  << "HTTP/1.1 403 Forbidden[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Server: nginx/1.18.0 (Ubuntu)[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Date: Tue, 16 Sep 2025 21:29:01 GMT[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Content-Length: 43[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Connection: keep-alive[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "X-Powered-By: Express[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "Access-Control-Allow-Origin: *[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.wire --  << "[\r][\n]"
+00:29:09.200 [main] DEBUG org.apache.http.impl.conn.DefaultClientConnection -- Receiving response: HTTP/1.1 403 Forbidden
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << HTTP/1.1 403 Forbidden
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Server: nginx/1.18.0 (Ubuntu)
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Date: Tue, 16 Sep 2025 21:29:01 GMT
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Content-Type: application/json; charset=utf-8
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Content-Length: 43
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Connection: keep-alive
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << X-Powered-By: Express
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << Access-Control-Allow-Origin: *
+00:29:09.200 [main] DEBUG org.apache.http.headers -- << ETag: W/"2b-GUFP7oy+YVFqK6yYnchJLDGbm7o"
+00:29:09.200 [main] DEBUG org.apache.http.impl.client.DefaultHttpClient -- Connection can be kept alive indefinitely
+00:29:09.200 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsing response as: application/json; charset=utf-8
+00:29:09.200 [main] DEBUG io.restassured.internal.RestAssuredHttpBuilder -- Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+]]></system-out>
+    <system-err><![CDATA[сент. 17, 2025 12:29:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+сент. 17, 2025 12:29:05 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 140.0.7339.128. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>

@@ -20,7 +20,6 @@ public class LoginTest extends BrowserBaseTest {
 
     private HomePage homePage;
     private LoginPage loginPage;
-    private PersonalAccountPage personalAccountPage;
     private RegistrationPage registrationPage;
     private PasswordRecoveryPage passwordRecoveryPage;
 
@@ -82,8 +81,7 @@ public class LoginTest extends BrowserBaseTest {
         assertTrue(loginPage.openingLoginForm(), "Форма входа не отображается");
         loginPage.fillUserLoginForm(uniqueEmail, uniquePassword);
         loginPage.clickOnSignButton();// кликаем по кнопке Войти
-        Thread.sleep(5000);
-        // Проверяем, что регистрация выполнилась успешно (выполнен переход на стартовую страницу
+        homePage.waitForLoadHeader();
         assertTrue(homePage.inscriptionCollectBurgerVisible(), "Надпись Соберите бургер не отображается");
     }
 
@@ -101,8 +99,7 @@ public class LoginTest extends BrowserBaseTest {
         loginPage = new LoginPage(driver);
         loginPage.fillUserLoginForm(uniqueEmail, uniquePassword);
         loginPage.clickOnSignButton();// кликаем по кнопке Войти
-        Thread.sleep(5000);
-        // Проверяем, что регистрация выполнилась успешно (выполнен переход на стартовую страницу
+        homePage.waitForLoadHeader();
         assertTrue(homePage.inscriptionCollectBurgerVisible(), "Надпись Соберите бургер не отображается");
     }
 
@@ -126,8 +123,7 @@ public class LoginTest extends BrowserBaseTest {
         loginPage = new LoginPage(driver);
         loginPage.fillUserLoginForm(uniqueEmail, uniquePassword);
         loginPage.clickOnSignButton();// кликаем по кнопке Войти
-        Thread.sleep(5000);
-        // Проверяем, что регистрация выполнилась успешно (выполнен переход на стартовую страницу
+        homePage.waitForLoadHeader();
         assertTrue(homePage.inscriptionCollectBurgerVisible(), "Надпись Соберите бургер не отображается");
     }
 
@@ -151,8 +147,7 @@ public class LoginTest extends BrowserBaseTest {
         loginPage = new LoginPage(driver);
         loginPage.fillUserLoginForm(uniqueEmail, uniquePassword);
         loginPage.clickOnSignButton();// кликаем по кнопке Войти
-        Thread.sleep(5000);
-        // Проверяем, что регистрация выполнилась успешно (выполнен переход на стартовую страницу
+        homePage.waitForLoadHeader();
         assertTrue(homePage.inscriptionCollectBurgerVisible(), "Надпись Соберите бургер не отображается");
     }
 }
